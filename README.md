@@ -1,5 +1,12 @@
 # CHIMERA
 
+> **This fork adds [`choir/`](choir/README.md):** 49 CHIMERA voices singing as a choir on 3D
+> wireframe bodies, rendered to a checked video with one command. The choir pipeline is by
+> [MazadiaS](https://github.com/MazadiaS), built with Claude Code. Everything else is
+> [CHIMERA](https://github.com/jamesondh/chimera-vocal-synth) by jamesondh, unchanged.
+>
+> ![The choir singing Jingle Bells in the snow](choir/media/jingle-bells.gif)
+
 A physical-modeling voice synthesizer in the browser. Every sound comes from a simulated
 airway (lungs, vocal folds or syrinx, a branched vocal tract, lips, nose), not from samples.
 The engine is Rust, compiled to WebAssembly for an AudioWorklet; the same code runs natively
