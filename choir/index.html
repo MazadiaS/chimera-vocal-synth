@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CHIMERA choir</title>
+    <style>
+      html, body { margin: 0; height: 100%; background: #000; overflow: hidden; }
+      canvas { display: block; width: 100vw; height: 100vh; }
+      #start { position: fixed; inset: 0; display: grid; place-items: center; color: #eef6f8; font: 16px/1.4 system-ui, sans-serif; cursor: pointer; background: rgba(0,0,0,.35); }
+      #start[hidden] { display: none; }
+    </style>
+  </head>
+  <body>
+    <canvas></canvas>
+    <div id="start" hidden>Loading the choir…</div>
+    <script type="module" src="./scene.ts"></script>
+  </body>
+</html>

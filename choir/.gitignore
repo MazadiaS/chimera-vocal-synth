@@ -1,0 +1,4 @@
+# rendered videos, contact sheets and reports
+out/
+# a recording and anything derived from it (lip-sync): keep copyrighted audio out of git
+lipsync/data/
